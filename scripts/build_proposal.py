@@ -22,24 +22,32 @@ def build():
     pdfmetrics.registerFont(TTFont('DV-Bold', str(fonts / 'DejaVuSans-Bold.ttf')))
     pdfmetrics.registerFontFamily('DV', normal='DV', bold='DV-Bold')
     body = ParagraphStyle('body', fontName='DV', fontSize=9.0, leading=11.7,
-                          spaceAfter=5.1, textColor=colors.HexColor('#17212b'), alignment=TA_LEFT)
+                          spaceAfter=3.5, firstLineIndent=12,
+                          textColor=colors.HexColor('#17212b'), alignment=TA_LEFT)
     title = ParagraphStyle('title', parent=body, fontName='DV-Bold', fontSize=14.5,
-                           leading=20, spaceAfter=5, textColor=colors.HexColor('#133b56'))
+                           leading=20, firstLineIndent=0, spaceAfter=5,
+                           textColor=colors.HexColor('#133b56'))
     subtitle = ParagraphStyle('subtitle', parent=body, fontSize=8.5, leading=11,
-                              textColor=colors.HexColor('#526675'), spaceAfter=11)
-    refs = ParagraphStyle('refs', parent=body, fontSize=7.5, leading=9.4, spaceAfter=3.0)
+                              firstLineIndent=0, textColor=colors.HexColor('#526675'), spaceAfter=5)
+    heading_style = ParagraphStyle('heading', parent=body, fontName='DV-Bold',
+                                   fontSize=10.2, leading=13, firstLineIndent=0,
+                                   spaceBefore=6.5, spaceAfter=3.5,
+                                   textColor=colors.HexColor('#133b56'), keepWithNext=True)
+    refs = ParagraphStyle('refs', parent=body, fontSize=7.3, leading=9.1,
+                          firstLineIndent=-12, leftIndent=12, spaceAfter=3.0)
     story = [Paragraph(escape(data['title']), title), Paragraph(escape(data['subtitle']), subtitle)]
     for heading, content in data['sections']:
-        story.append(Paragraph(f'<b>{escape(heading)}.</b> {escape(content)}', body))
-    story.append(Spacer(1, 2))
-    story.append(Paragraph('<b>Литература: краткий обзор 6 источников</b>', body))
+        story.append(Paragraph(escape(heading), heading_style))
+        for paragraph in content.split('\n\n'):
+            story.append(Paragraph(escape(paragraph), body))
+    story.append(Paragraph('Литература', heading_style))
     for i, ref in enumerate(data['references'], 1):
         story.append(Paragraph(
             f'[{i}] <link href="{escape(ref["url"])}" color="#176a8a">{escape(ref["label"])}</link> '
             f'{escape(ref["note"])}', refs))
     output = ROOT / 'proposal.pdf'
-    doc = SimpleDocTemplate(str(output), pagesize=A4, rightMargin=32, leftMargin=32,
-                            topMargin=27, bottomMargin=27, title=data['title'],
+    doc = SimpleDocTemplate(str(output), pagesize=A4, rightMargin=35, leftMargin=35,
+                            topMargin=28, bottomMargin=28, title=data['title'],
                             author='Василиса Григорьева', pageCompression=1, invariant=1)
     doc.build(story)
     pdf = PdfReader(output)
