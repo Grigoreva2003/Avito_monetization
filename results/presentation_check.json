@@ -1,0 +1,11 @@
+{
+  "slides": 10,
+  "pptx_sha256": "e549c895dbd56f511fad64415784d2e9314223faf768881bbe5ad5419dadd6d6",
+  "structure_passed": true,
+  "layout_findings": 0,
+  "native_tables": 4,
+  "first_party_reimport_passed": true,
+  "speaker_notes_with_cues_and_sources": 10,
+  "visual_review": "All slides rendered from saved PPTX and inspected; 9 report pages inspected.",
+  "limitations": "Editing in Microsoft PowerPoint was not tested. PDF slides are rendered snapshots; edit PPTX or slides.json."
+}

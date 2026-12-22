@@ -1,0 +1,9 @@
+{
+  "frozen_sha256": "4feeecf9609f81d8ed46cbf2ebd65139b8afafe388d5bb6e8ec88ee9bb7d6dbb",
+  "source_sha256": "b60e660c4e524d19b1a2372bb646838eb0c05ef65c38dc7a5faf166e278cb8ba",
+  "test_seconds": 1.6257258750119945,
+  "episodes": 16200,
+  "scenarios": 9,
+  "policies": 6,
+  "independent_seeds_per_scenario": 300
+}

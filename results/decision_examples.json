@@ -1,0 +1,28 @@
+[
+  {
+    "origin": 0,
+    "destination": 2,
+    "tier": 1,
+    "minutes_left": 480,
+    "km_left": 200,
+    "scenario": "q0.15_r4",
+    "reward": 720.64,
+    "duration": 47,
+    "distance": 20,
+    "wait_value": 4549.460995761751,
+    "accept_value": 4638.693221233512
+  },
+  {
+    "origin": 0,
+    "destination": 2,
+    "tier": 1,
+    "minutes_left": 60,
+    "km_left": 200,
+    "scenario": "q0.15_r4",
+    "reward": 720.64,
+    "duration": 47,
+    "distance": 20,
+    "wait_value": 497.36339848794705,
+    "accept_value": 720.64
+  }
+]

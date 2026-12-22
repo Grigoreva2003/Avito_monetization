@@ -1,0 +1,7 @@
+*.pdf binary
+*.pptx binary
+*.png binary
+*.npz binary
+*.ttf binary
+# csv.DictWriter emits CRLF; keep exact bytes for reproduction checks.
+*.csv -text whitespace=cr-at-eol
