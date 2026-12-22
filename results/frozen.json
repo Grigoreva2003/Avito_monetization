@@ -1,0 +1,282 @@
+{
+  "protocol_version": 1,
+  "config": {
+    "version": 1,
+    "horizon": 480,
+    "distance_budget": 200,
+    "start_zone": 0,
+    "cost_per_km": 10.0,
+    "base_rates": [
+      0.05,
+      0.15,
+      0.3
+    ],
+    "demand_ratios": [
+      1,
+      2,
+      4
+    ],
+    "hour_profile": [
+      0.8,
+      1.0,
+      1.3,
+      1.1,
+      0.9,
+      0.8,
+      1.2,
+      0.9
+    ],
+    "ride_km": [
+      [
+        4,
+        9,
+        18
+      ],
+      [
+        9,
+        5,
+        12
+      ],
+      [
+        18,
+        12,
+        6
+      ]
+    ],
+    "ride_minutes": [
+      [
+        12,
+        23,
+        42
+      ],
+      [
+        23,
+        14,
+        30
+      ],
+      [
+        42,
+        30,
+        17
+      ]
+    ],
+    "pickup_minutes": [
+      3,
+      4,
+      6
+    ],
+    "length_factors": [
+      0.7,
+      1.0,
+      1.3
+    ],
+    "class_probabilities": [
+      0.3,
+      0.5,
+      0.2
+    ],
+    "destination_probabilities": [
+      [
+        0.35,
+        0.4,
+        0.25
+      ],
+      [
+        0.4,
+        0.35,
+        0.25
+      ],
+      [
+        0.45,
+        0.35,
+        0.2
+      ]
+    ],
+    "destination_pay_factors": [
+      1.0,
+      1.05,
+      1.12
+    ],
+    "fare_intercept": 120,
+    "fare_per_ride_km": 25,
+    "fare_per_ride_minute": 6,
+    "train_seeds": [
+      0,
+      1000
+    ],
+    "validation_seeds": [
+      1000,
+      1200
+    ],
+    "test_seeds": [
+      2000,
+      2300
+    ],
+    "threshold_per_minute": [
+      0,
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24,
+      26,
+      28,
+      30,
+      32,
+      34,
+      36,
+      38
+    ],
+    "threshold_per_km": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25,
+      30,
+      35,
+      40,
+      45,
+      50,
+      55,
+      60,
+      65,
+      70,
+      75,
+      80,
+      85,
+      90,
+      95
+    ],
+    "smoothing_strengths": [
+      0,
+      1,
+      10,
+      100
+    ],
+    "bootstrap_repetitions": 2000,
+    "bootstrap_seed": 73912,
+    "trace_scenario": "q0.15_r4",
+    "decision_examples": [
+      {
+        "origin": 0,
+        "destination": 2,
+        "tier": 1,
+        "minutes_left": 480,
+        "km_left": 200
+      },
+      {
+        "origin": 0,
+        "destination": 2,
+        "tier": 1,
+        "minutes_left": 60,
+        "km_left": 200
+      }
+    ]
+  },
+  "source_sha256": "b60e660c4e524d19b1a2372bb646838eb0c05ef65c38dc7a5faf166e278cb8ba",
+  "python": "3.12.16",
+  "numpy": "2.5.5",
+  "selected": {
+    "q0.05_r1": {
+      "per_minute": 0,
+      "per_km": 0,
+      "dp": 0
+    },
+    "q0.05_r2": {
+      "per_minute": 0,
+      "per_km": 0,
+      "dp": 0
+    },
+    "q0.05_r4": {
+      "per_minute": 0,
+      "per_km": 0,
+      "dp": 0
+    },
+    "q0.15_r1": {
+      "per_minute": 0,
+      "per_km": 0,
+      "dp": 0
+    },
+    "q0.15_r2": {
+      "per_minute": 0,
+      "per_km": 0,
+      "dp": 0
+    },
+    "q0.15_r4": {
+      "per_minute": 0,
+      "per_km": 0,
+      "dp": 0
+    },
+    "q0.30_r1": {
+      "per_minute": 12,
+      "per_km": 30,
+      "dp": 0
+    },
+    "q0.30_r2": {
+      "per_minute": 0,
+      "per_km": 0,
+      "dp": 0
+    },
+    "q0.30_r4": {
+      "per_minute": 0,
+      "per_km": 0,
+      "dp": 0
+    }
+  },
+  "comparisons": [
+    "all",
+    "per_minute",
+    "per_km",
+    "dp_no_zone"
+  ],
+  "reference": "oracle_dp",
+  "uncertainty": "paired percentile bootstrap; all cells reported",
+  "model_sha256": {
+    "q0.05_r1_counts.npz": "7569897878b64a8cdc7498182a6590a560d3d1d8651bc98d1e7d1ecdc0bb9aee",
+    "q0.05_r1_dp.npz": "b34beb12d9d0aa4faedeaf3da2c0e3fdd6c0def77676f4c8f4e8b782ee9c267e",
+    "q0.05_r1_dp_no_zone.npz": "c021494ed8ae6e2b192ea655e5e3bc6ae0dd77b9fe11fff13e05025cec94ab35",
+    "q0.05_r1_oracle_dp.npz": "9f627b82a93a76fd310710173cd488c11daf1d3f6d0107b287e26b2c53f41d32",
+    "q0.05_r2_counts.npz": "3c37c7a99f90d26d86a5c43d69119fdaa3d1a05e00db42e107a7508570d16161",
+    "q0.05_r2_dp.npz": "1567fb1e792430f3e7c358b227dc247def1446c1a3b04991e00f6041d61f72d0",
+    "q0.05_r2_dp_no_zone.npz": "685820e7862244eb583c5ab6835901f84c09f1c531c8c23ad122bf4743e6ec5d",
+    "q0.05_r2_oracle_dp.npz": "680ef37d4553ce40296736106300ce2a0318ce2f48f3036925f21748c31dfc01",
+    "q0.05_r4_counts.npz": "ddc28adfcd7fee82adf7601137cde21e39a381890c64e326554268a8de46ccbe",
+    "q0.05_r4_dp.npz": "afeb2567039f903124b6231ec2d22643333a655c98dd402574b7fdc6b90af9ce",
+    "q0.05_r4_dp_no_zone.npz": "6ff1cd32f67f0d12ba055262d80615c9c8c5e269349c95a5f015028ffe37cc80",
+    "q0.05_r4_oracle_dp.npz": "474a3ad27ab80cb673f0633fdbe3b50b8e00b19eb3730b9bae23c916d6176936",
+    "q0.15_r1_counts.npz": "6dca3f16672e58ff87a69c8e5d0bde82e3d209fb7dd8378bf6ca24d56e3c4341",
+    "q0.15_r1_dp.npz": "edb20510415d01c2d80d0f4770130607b96c39ddd4655fe09cb0bcef548694df",
+    "q0.15_r1_dp_no_zone.npz": "b98bc9c62be39d9a3e2bba60b1039f0c7fc368ad00e90434ec8015a09c861435",
+    "q0.15_r1_oracle_dp.npz": "3840972bcd5cdf46d8fa76c8bd940a1465ff8a0ae115ce7407cfa304dac7a233",
+    "q0.15_r2_counts.npz": "57e0f875d016fa8e4a0b449d85823eb19eedfa0b8a93fc8c1f1abb404416a231",
+    "q0.15_r2_dp.npz": "3e94366edddd9ac520464e953921071a925c15b3443c64c3beed3f07454cf1da",
+    "q0.15_r2_dp_no_zone.npz": "a1c6841c6a9695e1ccc9c36f8b8181c91a12fbbf001d0f9c082488b5b4783bde",
+    "q0.15_r2_oracle_dp.npz": "9b6f1799bdcad9f24ae016c0154673c8a215679d9168910750d7d492edaa1763",
+    "q0.15_r4_counts.npz": "358381262d2e241523ff825285696b46ed4d1001d065db0f8cce245c3c7a1b96",
+    "q0.15_r4_dp.npz": "a7f03f047f38819cc35f826e72730288085aac75febe3637086da1ffd34f883c",
+    "q0.15_r4_dp_no_zone.npz": "a572dc91ba1a69f70469be72c7783b71bfe5d6f8f31cafc39639956aaf503dce",
+    "q0.15_r4_oracle_dp.npz": "62b9d43545c49b00ee40f0fabd0f3e58a11d302db4a83736c8f63f6203fadde0",
+    "q0.30_r1_counts.npz": "a6b4044167dd15f163dc5530155cc6ff9430e2b44bf852ee539058121ad4581c",
+    "q0.30_r1_dp.npz": "24cbdf0f0fe53d7129768bd9427174ce6c9563b2eb2fa942be150d9891689229",
+    "q0.30_r1_dp_no_zone.npz": "f6604914f63ed80988cd25ceaf0d997e62222ea3e26911d6c1da2a2e581ccf18",
+    "q0.30_r1_oracle_dp.npz": "b0cf49ba220cb9b5b035cb39f8fe6d4695b7bd4a491f92333ce5d75ab5867032",
+    "q0.30_r2_counts.npz": "a8e60b7eb82993cc5f72cc81d44f5027b2c52db25391330bc510031ae984f4ac",
+    "q0.30_r2_dp.npz": "76c651ea796756b835abb911d2363c69f2e2c304a0e3a6560995fb123db4ca15",
+    "q0.30_r2_dp_no_zone.npz": "a78e5af0030cc86c36de2f243018ab75e554dbd065ca0a64e456dab3ea2a8a44",
+    "q0.30_r2_oracle_dp.npz": "91feb4efa7ef7af032a5a6369befb7a6070b0dc5797983701ce70bd97dc07e5f",
+    "q0.30_r4_counts.npz": "d21f22101d53bdbe36cbb9b3d38e313807c737b28fb3861f2cd3a53b74f1d031",
+    "q0.30_r4_dp.npz": "30a53c72a1216530d32bc9ac639dd0a4a8b29e89359ae0a5fae77dd925c1d558",
+    "q0.30_r4_dp_no_zone.npz": "3e24f1baaf1a47bc64f62c9bab7747b357366e81e1fd06df77f92dcd12dfd8ad",
+    "q0.30_r4_oracle_dp.npz": "335d14eb06529805becaf5af3b74510c4568bad8fd1ce3b6a19ae787f2e67b66"
+  },
+  "prepare_seconds": 11.498513457991066
+}
