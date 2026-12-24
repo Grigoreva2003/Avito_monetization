@@ -1,0 +1,7 @@
+{
+  "frozen_sha256": "d8aa5506b55fb16be7ebbbe5a1b25edcd294c16b2395be8c5227d384a0456358",
+  "test_pool_sha256": "0c99fe7549b4eadd4ca002ad95e9c0734ecfad19d9ea6fd038d10fb2215dfe94",
+  "test_episodes_sha256": "bce4950fd948283a538a225f2a329e2781c22a60d79fb41984bcc768cb231a86",
+  "policy_episodes": 48000,
+  "test_seconds": 1.978801458986709
+}

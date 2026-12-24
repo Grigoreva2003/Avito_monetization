@@ -1,0 +1,47 @@
+[
+  {
+    "hypothesis": "H1",
+    "contrast": "DP - tuned per-minute; K=1; volume_q020",
+    "role": "secondary_descriptive",
+    "n": 1000,
+    "a_mean": 256.88042401256,
+    "b_mean": 245.66589719624002,
+    "difference": 11.21452681632,
+    "difference_sd": 32.12750694533358,
+    "ci_low": 9.238376911975001,
+    "ci_high": 13.20754820719125,
+    "relative_percent": 4.564950587081991,
+    "supported": true,
+    "uncertainty": "Monte Carlo conditional on fixed trip pools, frequencies and fitted models"
+  },
+  {
+    "hypothesis": "H2",
+    "contrast": "DP - pooled DP; K=1; volume_q020",
+    "role": "secondary_descriptive",
+    "n": 1000,
+    "a_mean": 256.88042401256,
+    "b_mean": 247.02371103180002,
+    "difference": 9.85671298076,
+    "difference_sd": 29.79112921917798,
+    "ci_low": 7.985895131288999,
+    "ci_high": 11.693615905922247,
+    "relative_percent": 3.990189014483358,
+    "supported": true,
+    "uncertainty": "Monte Carlo conditional on fixed trip pools, frequencies and fitted models"
+  },
+  {
+    "hypothesis": "H3",
+    "contrast": "DP K=3 - DP K=1; volume_q020",
+    "role": "secondary_descriptive",
+    "n": 1000,
+    "a_mean": 307.8613414177,
+    "b_mean": 256.88042401256,
+    "difference": 50.980917405140005,
+    "difference_sd": 33.032079749421115,
+    "ci_low": 48.94027321859299,
+    "ci_high": 53.050224728389004,
+    "relative_percent": 19.846166791848383,
+    "supported": true,
+    "uncertainty": "Monte Carlo conditional on fixed trip pools, frequencies and fitted models"
+  }
+]

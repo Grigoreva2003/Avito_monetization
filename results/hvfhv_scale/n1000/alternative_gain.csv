@@ -1,0 +1,5 @@
+scenario,contrast,n,a_mean,b_mean,difference,difference_sd,ci_low,ci_high,relative_percent,supported,uncertainty
+volume_q010,DP K=3 - K=1,1000,265.27317676112,215.03677625407,50.23640050705,34.66032676647897,48.095368880963996,52.359321588590745,23.36177159189494,True,"Monte Carlo conditional on fixed trip pools, frequencies and fitted models"
+volume_q020,DP K=3 - K=1,1000,293.98274364005,254.08140841515998,39.90133522489,36.28249674247787,37.63502456435175,42.177051610178005,15.704153827616004,True,"Monte Carlo conditional on fixed trip pools, frequencies and fitted models"
+volume_q040,DP K=3 - K=1,1000,307.80507387321,284.97587309736,22.829200775849998,41.635676457014,20.275967073777004,25.44769138172375,8.01092405743786,True,"Monte Carlo conditional on fixed trip pools, frequencies and fitted models"
+flat_q020,DP K=3 - K=1,1000,293.68449450636996,244.77467469945003,48.90981980692,30.74962191525933,46.9684582433025,50.852816629553004,19.981568708843998,True,"Monte Carlo conditional on fixed trip pools, frequencies and fitted models"

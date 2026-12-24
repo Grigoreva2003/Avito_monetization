@@ -1,0 +1,4 @@
+hypothesis,contrast,role,n,a_mean,b_mean,difference,difference_sd,ci_low,ci_high,relative_percent,supported,uncertainty
+H1,DP - tuned per-minute; K=1; volume_q020,secondary_descriptive,1000,256.88042401256,245.66589719624002,11.21452681632,32.12750694533358,9.238376911975001,13.20754820719125,4.564950587081991,True,"Monte Carlo conditional on fixed trip pools, frequencies and fitted models"
+H2,DP - pooled DP; K=1; volume_q020,secondary_descriptive,1000,256.88042401256,247.02371103180002,9.85671298076,29.79112921917798,7.985895131288999,11.693615905922247,3.990189014483358,True,"Monte Carlo conditional on fixed trip pools, frequencies and fitted models"
+H3,DP K=3 - DP K=1; volume_q020,secondary_descriptive,1000,307.8613414177,256.88042401256,50.980917405140005,33.032079749421115,48.94027321859299,53.050224728389004,19.846166791848383,True,"Monte Carlo conditional on fixed trip pools, frequencies and fitted models"

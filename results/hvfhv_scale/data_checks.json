@@ -1,0 +1,64 @@
+{
+  "passed": true,
+  "unique_source_rows_verified": 332000,
+  "months": {
+    "2024-01": {
+      "n": 300000,
+      "matched_attributes": 300000
+    },
+    "2024-02": {
+      "n": 2000,
+      "matched_attributes": 2000
+    },
+    "2024-03": {
+      "n": 30000,
+      "matched_attributes": 30000
+    }
+  },
+  "checks": {
+    "1000:size": true,
+    "1000:fixed_72_quotas": true,
+    "1000:same_availability": true,
+    "1000:3_zones": true,
+    "1000:same_target": true,
+    "1000:2024-02:same_pool": true,
+    "1000:2024-02:same_csv": true,
+    "1000:2024-03:same_pool": true,
+    "1000:2024-03:same_csv": true,
+    "100000:size": true,
+    "100000:fixed_72_quotas": true,
+    "100000:same_availability": true,
+    "100000:3_zones": true,
+    "100000:same_target": true,
+    "100000:2024-02:same_pool": true,
+    "100000:2024-02:same_csv": true,
+    "100000:2024-03:same_pool": true,
+    "100000:2024-03:same_csv": true,
+    "300000:size": true,
+    "300000:fixed_72_quotas": true,
+    "300000:same_availability": true,
+    "300000:3_zones": true,
+    "300000:same_target": true,
+    "300000:2024-02:same_pool": true,
+    "300000:2024-02:same_csv": true,
+    "300000:2024-03:same_pool": true,
+    "300000:2024-03:same_csv": true,
+    "train_nested": true,
+    "prior_10000_nested": true,
+    "control_unchanged": true,
+    "validation_unchanged": true,
+    "2024-01:unique": true,
+    "2024-01:exact_csv_quotas": true,
+    "2024-01:official_attributes": true,
+    "2024-02:unique": true,
+    "2024-02:exact_csv_quotas": true,
+    "2024-02:official_attributes": true,
+    "2024-03:unique": true,
+    "2024-03:exact_csv_quotas": true,
+    "fresh_march_disjoint": true,
+    "2024-03:official_attributes": true,
+    "same_field_and_algorithm_config": true,
+    "100000:identical_1000_fields": true,
+    "300000:identical_1000_fields": true
+  }
+}

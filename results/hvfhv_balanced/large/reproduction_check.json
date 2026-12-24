@@ -1,0 +1,28 @@
+{
+  "passed": true,
+  "checks": {
+    "validation_tuning.csv": true,
+    "validation_episodes.csv": true,
+    "training_values.csv": true,
+    "test_episodes.csv": true,
+    "random_offer_examples.csv": true,
+    "summary.csv": true,
+    "comparisons.csv": true,
+    "hypotheses.csv": true,
+    "alternative_gain.csv": true,
+    "selected": true,
+    "config": true,
+    "source_sha256": true,
+    "data_sha256": true,
+    "model_sha256": true,
+    "model:volume_q040_k1.npz": true,
+    "model:volume_q040_k3.npz": true,
+    "model:volume_q010_k3.npz": true,
+    "model:volume_q010_k1.npz": true,
+    "model:flat_q020_k3.npz": true,
+    "model:flat_q020_k1.npz": true,
+    "model:volume_q020_k1.npz": true,
+    "model:volume_q020_k3.npz": true
+  },
+  "scope": "same small pools, same random seeds; not independent statistical evidence"
+}

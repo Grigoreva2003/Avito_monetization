@@ -1,0 +1,11 @@
+{
+  "rule": "First positive Bonferroni-adjusted 97.5% interval, or stop after 300000",
+  "tested_train_sizes": [
+    100000
+  ],
+  "positive_found": true,
+  "family_alpha": 0.05,
+  "per_comparison_alpha": 0.025,
+  "maximum_tests": 2,
+  "test_fields_fixed": 1000
+}

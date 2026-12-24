@@ -1,0 +1,22 @@
+[
+  {
+    "train_size": 100000,
+    "control_train_size": 1000,
+    "scenario": "volume_q020",
+    "menu_size": 1,
+    "method": "dp",
+    "role": "primary",
+    "family_tests": 2,
+    "n": 1000,
+    "a_mean": 256.88042401256,
+    "b_mean": 254.08140841515998,
+    "difference": 2.799015597399999,
+    "difference_sd": 23.384402702225742,
+    "ci_low": 1.1221198216722486,
+    "ci_high": 4.458447927645875,
+    "confidence": 0.975,
+    "relative_percent": 1.10162156879519,
+    "supported": true,
+    "uncertainty": "Conditional Monte Carlo; not training-sample or causal uncertainty"
+  }
+]
