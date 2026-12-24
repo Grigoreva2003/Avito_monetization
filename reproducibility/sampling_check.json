@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "checks": {
+    "balanced:2024-01:pools.npz": true,
+    "balanced:2024-01:trips.csv": true,
+    "balanced:2024-02:pools.npz": true,
+    "balanced:2024-02:trips.csv": true,
+    "balanced:2024-03:pools.npz": true,
+    "balanced:2024-03:trips.csv": true,
+    "scale:2024-03:pools.npz": true,
+    "scale:2024-03:trips.csv": true
+  }
+}

@@ -1,0 +1,244 @@
+[
+  {
+    "slide_id": "taxi_slide_01",
+    "title": "Какие заказы выгоднее принимать таксисту?",
+    "role": "cover",
+    "construction": "edit_existing_in_place",
+    "exemplar": "taxi_slide_01",
+    "seconds": 35,
+    "notes": "Проверяем решение одного водителя: принять текущий заказ или сохранить ресурсы для будущего. Реальные поездки взяты из HVFHV; последовательность предложений моделируется. Главная проверка новой серии — влияние размера обучающей базы при фиксированной географии.",
+    "sources": [
+      "https://github.com/Grigoreva2003/Avito_monetization/blob/main/report/report.md",
+      "https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page"
+    ],
+    "elements": {
+      "taxi_01_p1_i927": "keep/edit: existing template role",
+      "taxi_01_p1_i928": "keep/edit: existing template role",
+      "taxi_01_p1_i929": "keep/edit: existing template role",
+      "taxi_01_p1_i930": "keep/edit: existing template role",
+      "taxi_author": "keep/edit: existing template role"
+    }
+  },
+  {
+    "slide_id": "taxi_slide_02",
+    "title": "Четыре проверяемые гипотезы",
+    "role": "hypotheses",
+    "construction": "edit_existing_in_place",
+    "exemplar": "taxi_slide_02",
+    "seconds": 50,
+    "notes": "G1 — единственная основная проверка: увеличение train при общем test. G2–G4 отвечают на отдельные вопросы о методе, районе и числе кандидатов; их нельзя подменять друг другом. Основная ячейка: q₀=0.2 с частотным масштабированием, K=1.",
+    "sources": [
+      "https://github.com/Grigoreva2003/Avito_monetization/blob/main/report/report.md",
+      "https://github.com/Grigoreva2003/Avito_monetization/tree/main/results/hvfhv_scale/n100000/primary_comparison.json"
+    ],
+    "elements": {
+      "taxi_02_p4_i958": "keep/edit: existing template role",
+      "taxi_02_p4_i959": "keep/edit: existing template role",
+      "taxi_02_p4_i960": "keep/edit: existing template role",
+      "taxi_02_p4_i961": "keep/edit: existing template role",
+      "taxi_02_p4_i962": "keep/edit: existing template role",
+      "taxi_02_p4_i963": "keep/edit: existing template role",
+      "taxi_02_p4_i964": "keep/edit: existing template role",
+      "taxi_02_p4_i965": "keep/edit: existing template role",
+      "taxi_02_p4_i967": "keep/edit: existing template role",
+      "taxi_02_p4_i969": "keep/edit: existing template role",
+      "taxi_02_p4_i970": "keep/edit: existing template role",
+      "taxi_02_p4_i972": "keep/edit: existing template role",
+      "taxi_02_p4_i973": "keep/edit: existing template role"
+    }
+  },
+  {
+    "slide_id": "taxi_slide_03",
+    "title": "Два ограниченных ресурса",
+    "role": "model",
+    "construction": "edit_existing_in_place",
+    "exemplar": "taxi_slide_03",
+    "seconds": 55,
+    "notes": "Ресурсы соблюдаются на каждой траектории. Длительность действия зависит от заказа, поэтому это полумарковская модель. Километры и минуты для бюджета округляются вверх; денежные затраты считаются по неокруглённому расстоянию. Выплата driver_pay уже за вычетом комиссии.",
+    "sources": [
+      "https://github.com/Grigoreva2003/Avito_monetization/blob/main/report/report.md",
+      "https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page"
+    ],
+    "elements": {
+      "taxi_03_p24_i1228": "keep/edit: existing template role",
+      "taxi_03_p24_i1229": "keep/edit: existing template role",
+      "taxi_03_p24_i1230": "keep/edit: existing template role",
+      "taxi_03_p24_i1231": "keep/edit: existing template role",
+      "taxi_03_p24_i1232": "keep/edit: existing template role",
+      "taxi_03_p24_i1233": "keep/edit: existing template role",
+      "taxi_03_p24_i1234": "keep/edit: existing template role"
+    }
+  },
+  {
+    "slide_id": "taxi_slide_04",
+    "title": "Динамическое программирование",
+    "role": "algorithm",
+    "construction": "edit_existing_in_place",
+    "exemplar": "taxi_slide_04",
+    "seconds": 60,
+    "notes": "V — ожидаемая будущая ценность до появления предложения. Беллман усредняется по январским меню: 128 на час и район. Значения меньшего остатка времени уже известны, поэтому нужен один проход обратной индукции. В политике будущая разность умножается на β, выбранную по validation; в основной ячейке β=1.",
+    "sources": [
+      "https://github.com/Grigoreva2003/Avito_monetization/blob/main/report/report.md",
+      "https://introml.mit.edu/notes/mdp.html"
+    ],
+    "elements": {
+      "taxi_04_p4_i958": "keep/edit: existing template role",
+      "taxi_04_p4_i959": "keep/edit: existing template role",
+      "taxi_04_p4_i960": "keep/edit: existing template role",
+      "taxi_04_p4_i961": "keep/edit: existing template role",
+      "taxi_04_p4_i962": "keep/edit: existing template role",
+      "taxi_04_p4_i963": "keep/edit: existing template role",
+      "taxi_04_p4_i964": "keep/edit: existing template role",
+      "taxi_04_p4_i965": "keep/edit: existing template role",
+      "taxi_04_p4_i967": "keep/edit: existing template role",
+      "taxi_04_p4_i969": "keep/edit: existing template role",
+      "taxi_04_p4_i970": "keep/edit: existing template role",
+      "taxi_04_p4_i972": "keep/edit: existing template role",
+      "taxi_04_p4_i973": "keep/edit: existing template role"
+    }
+  },
+  {
+    "slide_id": "taxi_slide_05",
+    "title": "Хронологическое разбиение",
+    "role": "data",
+    "construction": "edit_existing_in_place",
+    "exemplar": "taxi_slide_05",
+    "seconds": 55,
+    "notes": "Контрольный train из 1 000 поездок вложен в 100 000. Февраль и март общие для обеих моделей. Новый март исключает 3 300 ранее использованных строк. Зафиксированы все 72 доли час × отправление × назначение, а не только три маргинальные доли. Случайные поля — моделируемые смены, не реальные водители.",
+    "sources": [
+      "https://github.com/Grigoreva2003/Avito_monetization/blob/main/report/report.md",
+      "https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page"
+    ],
+    "elements": {
+      "taxi_05_p4_i958": "delete: superseded by native evidence",
+      "taxi_05_p4_i959": "delete: superseded by native evidence",
+      "taxi_05_p4_i960": "delete: superseded by native evidence",
+      "taxi_05_p4_i961": "delete: superseded by native evidence",
+      "taxi_05_p4_i962": "delete: superseded by native evidence",
+      "taxi_05_p4_i963": "delete: superseded by native evidence",
+      "taxi_05_p4_i964": "delete: superseded by native evidence",
+      "taxi_05_p4_i965": "delete: superseded by native evidence",
+      "taxi_05_p4_i967": "delete: superseded by native evidence",
+      "taxi_05_p4_i969": "delete: superseded by native evidence",
+      "taxi_05_p4_i970": "keep/edit: existing template role",
+      "taxi_05_p4_i972": "delete: superseded by native evidence",
+      "taxi_05_p4_i973": "delete: superseded by native evidence"
+    }
+  },
+  {
+    "slide_id": "taxi_slide_06",
+    "title": "Базовые методы и абляция",
+    "role": "comparison",
+    "construction": "edit_existing_in_place",
+    "exemplar": "taxi_slide_06",
+    "seconds": 45,
+    "notes": "Все методы получают одинаковые предложения и лимиты. ДП и обе пороговые базы имеют по 20 значений параметра; выбираем средний доход по февралю. Абляция без района наследует β полной модели — это контролируемое удаление компонента, а не независимо оптимизированная альтернативная модель. ДП с β=1 — диагностика, не оракул.",
+    "sources": [
+      "https://github.com/Grigoreva2003/Avito_monetization/blob/main/report/report.md",
+      "https://github.com/Grigoreva2003/Avito_monetization/tree/main/results/hvfhv_scale/n100000/frozen.json"
+    ],
+    "elements": {
+      "taxi_06_p24_i1228": "keep/edit: existing template role",
+      "taxi_06_p24_i1229": "delete: superseded by native evidence",
+      "taxi_06_p24_i1230": "delete: superseded by native evidence",
+      "taxi_06_p24_i1231": "delete: superseded by native evidence",
+      "taxi_06_p24_i1232": "delete: superseded by native evidence",
+      "taxi_06_p24_i1233": "delete: superseded by native evidence",
+      "taxi_06_p24_i1234": "delete: superseded by native evidence"
+    }
+  },
+  {
+    "slide_id": "taxi_slide_07",
+    "title": "Основной результат",
+    "role": "result",
+    "construction": "edit_existing_in_place",
+    "exemplar": "taxi_slide_07",
+    "seconds": 55,
+    "notes": "Сравнение: ДП на 100 000 против ДП на 1 000. До нового test были объявлены ступени 100 000 и 300 000, Bonferroni и правило остановки. Положительная нижняя граница достигнута на первой ступени; вторая не тестировалась. Интервал отражает Monte Carlo при фиксированных данных и обученных моделях.",
+    "sources": [
+      "https://github.com/Grigoreva2003/Avito_monetization/tree/main/results/hvfhv_scale/n100000/primary_comparison.json",
+      "https://github.com/Grigoreva2003/Avito_monetization/tree/main/results/hvfhv_scale/stopping_decision.json"
+    ],
+    "elements": {
+      "taxi_07_p4_i958": "keep/edit: existing template role",
+      "taxi_07_p4_i959": "keep/edit: existing template role",
+      "taxi_07_p4_i960": "keep/edit: existing template role",
+      "taxi_07_p4_i961": "keep/edit: existing template role",
+      "taxi_07_p4_i962": "keep/edit: existing template role",
+      "taxi_07_p4_i963": "keep/edit: existing template role",
+      "taxi_07_p4_i964": "keep/edit: existing template role",
+      "taxi_07_p4_i965": "keep/edit: existing template role",
+      "taxi_07_p4_i967": "keep/edit: existing template role",
+      "taxi_07_p4_i969": "keep/edit: existing template role",
+      "taxi_07_p4_i970": "keep/edit: existing template role",
+      "taxi_07_p4_i972": "keep/edit: existing template role",
+      "taxi_07_p4_i973": "keep/edit: existing template role"
+    }
+  },
+  {
+    "slide_id": "taxi_slide_08",
+    "title": "Устойчивость результата",
+    "role": "chart",
+    "construction": "edit_existing_in_place",
+    "exemplar": "taxi_slide_08",
+    "seconds": 55,
+    "notes": "Показаны все восемь сценариев, а не только положительные. Основное сравнение выделено зелёным. При постоянном потоке и при низком потоке K=1 интервал включает ноль. Интервалы дополнительных сценариев описательные; поправка основного семейства не превращает их в восемь подтверждённых проверок.",
+    "sources": [
+      "https://github.com/Grigoreva2003/Avito_monetization/tree/main/results/hvfhv_scale/n100000/sample_size_effect.csv"
+    ],
+    "elements": {
+      "taxi_08_p26_i1249": "delete: superseded by native evidence",
+      "taxi_08_p26_i1251": "keep/edit: existing template role",
+      "taxi_chart_caption": "delete: superseded by native evidence"
+    }
+  },
+  {
+    "slide_id": "taxi_slide_09",
+    "title": "Область вывода",
+    "role": "limitations",
+    "construction": "edit_existing_in_place",
+    "exemplar": "taxi_slide_09",
+    "seconds": 50,
+    "notes": "Главное различие — реальные поездки и моделируемая последовательность решений. Нет наблюдаемой политики предложения и отклонения заказов. Увеличение пула не устраняет ошибки модели и интегрирования. Для типичного эффекта объёма данных нужны разные train-выборки; для заработка на платформе — полевой эксперимент.",
+    "sources": [
+      "https://github.com/Grigoreva2003/Avito_monetization/blob/main/report/report.md",
+      "https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page"
+    ],
+    "elements": {
+      "taxi_09_p24_i1228": "keep/edit: existing template role",
+      "taxi_09_p24_i1229": "keep/edit: existing template role",
+      "taxi_09_p24_i1230": "keep/edit: existing template role",
+      "taxi_09_p24_i1231": "keep/edit: existing template role",
+      "taxi_09_p24_i1232": "keep/edit: existing template role",
+      "taxi_09_p24_i1233": "keep/edit: existing template role",
+      "taxi_09_p24_i1234": "keep/edit: existing template role"
+    }
+  },
+  {
+    "slide_id": "taxi_slide_10",
+    "title": "Выводы и продолжение",
+    "role": "closing",
+    "construction": "edit_existing_in_place",
+    "exemplar": "taxi_slide_10",
+    "seconds": 40,
+    "notes": "Практическая идея — учитывать не только цену, но и ценность ресурсов после поездки. На фиксированной реальной выборке найден небольшой эффект размера train и преимущество ДП над простыми правилами. Следующие проверки: независимые обучающие выборки, новые месяцы и шум прогнозов. Репозиторий содержит исходные пулы, формулы, протоколы и одну команду повтора.",
+    "sources": [
+      "https://github.com/Grigoreva2003/Avito_monetization/blob/main/report/report.md",
+      "https://github.com/Grigoreva2003/Avito_monetization/tree/main/results/hvfhv_scale/n100000/hypotheses.json"
+    ],
+    "elements": {
+      "taxi_10_p32_i1318": "keep/edit: existing template role",
+      "taxi_10_p32_i1319": "keep/edit: existing template role",
+      "taxi_10_p32_i1320": "keep/edit: existing template role",
+      "taxi_10_p32_i1321": "keep/edit: existing template role",
+      "taxi_10_p32_i1322": "keep/edit: existing template role",
+      "taxi_10_p32_i1323": "keep/edit: existing template role",
+      "taxi_10_p32_i1324": "keep/edit: existing template role",
+      "taxi_10_p32_i1325": "keep/edit: existing template role",
+      "taxi_10_p32_i1326": "keep/edit: existing template role",
+      "taxi_10_p32_i1327": "keep/edit: existing template role",
+      "taxi_10_p32_i1328": "keep/edit: existing template role",
+      "taxi_10_p32_i1329": "keep/edit: existing template role"
+    }
+  }
+]

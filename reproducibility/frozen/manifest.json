@@ -1,0 +1,15 @@
+{
+  "commit": "c4bcb44",
+  "sha256": {
+    "taxi/hvfhv_scale_data.py": "da9d21511ea933cd785d7e46a4011cdc0854bd419dfa0460d73dbf11aa074750",
+    "taxi/hvfhv_model.py": "8108e79994a7271e667ac0d32bc2b892d5d6d233fee8a1344fee875f2a25c0d6",
+    "taxi/hvfhv_scale_experiment.py": "5f10d2887e8a77f4c7f166322b23c9c9c670110afabe9ee65e1b0015c62aa7ff",
+    "taxi/hvfhv_balanced_analysis.py": "a6ca73e17552ddfee6c24dd8b38386b80f6b56cba4a057dbc2e67c88198cde74",
+    "taxi/hvfhv_experiment.py": "5547faa307e8dd7b47713ae2f9deaa591c3cd5229917e9dca491c299b81f74d9",
+    "taxi/hvfhv_analysis.py": "ea071b815c7f34716c6000c96c014ee2beb98820637fe1549bfeed09121f2683",
+    "taxi/hvfhv_scale_analysis.py": "d29aec076f1e05bea1dce2880aa095940887cf655f204a2cfb89d938e30e2763",
+    "taxi/hvfhv_data.py": "15fe0f9c42dc64845249a8f3941053793cede77922c0bcbcb7e78051422d0368",
+    "taxi/hvfhv_balanced_experiment.py": "b6a2ec12210e656bbc2ccf7377e86983ca40a40d381346755bee96a92450b749",
+    "taxi/hvfhv_balanced_data.py": "444d23179d567db6c6cfe206bd90844696398581c257e35d86f8877096322f64"
+  }
+}

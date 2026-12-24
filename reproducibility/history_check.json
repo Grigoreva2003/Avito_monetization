@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "checks": {
+    "small": true,
+    "balanced_large": true,
+    "balanced_control": true
+  }
+}

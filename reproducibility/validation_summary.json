@@ -1,0 +1,12 @@
+{
+  "unit_tests": 13,
+  "unit_tests_passed": true,
+  "exact_main_reproduction": "refactor_check.json",
+  "exact_historical_reproduction": "history_check.json",
+  "exact_resampling": "sampling_check.json",
+  "validation_only_test_files": 0,
+  "proposal_pages": 1,
+  "slides": 10,
+  "pdf_and_slides_visually_checked": true,
+  "published_results_modified": false
+}

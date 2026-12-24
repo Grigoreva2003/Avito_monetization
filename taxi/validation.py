@@ -1,30 +1,33 @@
-"""Summarize validation alone; usable before any test fields are generated."""
-import argparse
+"""Summarize February only; this entry point never reads test files."""
+
 import csv
-from collections import defaultdict
 from pathlib import Path
 import numpy as np
-from .experiment import write_csv
+from .io import save_csv
 
 
-def summarize_validation(out):
-    groups=defaultdict(list)
-    with (out/'validation_episodes.csv').open() as f:
-        for row in csv.DictReader(f):
-            if row['split']!='validation': raise ValueError('Expected validation only')
-            groups[row['scenario'],row['method']].append(row)
-    summary=[]
-    for (sid,method),rows in sorted(groups.items()):
-        entry={'split':'validation','scenario':sid,'method':method,'n':len(rows)}
-        for metric in ['reward','waiting_share','distance_share','time_violation','distance_violation']:
-            vals=np.array([float(r[metric]) for r in rows])
-            entry[metric+'_mean']=float(vals.mean());entry[metric+'_sd']=float(vals.std(ddof=1))
-            entry[metric+'_max']=float(vals.max())
-        summary.append(entry)
-    write_csv(out/'validation_summary.csv',summary)
-    print('Validation-only summary:',out/'validation_summary.csv')
+def summarize_validation(output: Path) -> list[dict]:
+    with (output / "validation_episodes.csv").open() as stream:
+        records = list(csv.DictReader(stream))
+    groups = {}
+    for record in records:
+        key = (record["scenario"], record["menu_size"], record["method"])
+        groups.setdefault(key, []).append(record)
+    summary = []
+    for (scenario, menu_size, method), rows in sorted(groups.items()):
+        reward = np.array([float(row["reward"]) for row in rows])
+        summary.append(
+            dict(
+                split="validation",
+                scenario=scenario,
+                menu_size=int(menu_size),
+                method=method,
+                n=len(rows),
+                reward_mean=float(reward.mean()),
+                reward_sd=float(reward.std(ddof=1)),
+                time_violation_max=max(float(row["time_violation"]) for row in rows),
+                distance_violation_max=max(float(row["distance_violation"]) for row in rows),
+            )
+        )
+    save_csv(output / "validation_summary.csv", summary)
     return summary
-
-if __name__=='__main__':
-    p=argparse.ArgumentParser();p.add_argument('--output',default='results/v2');a=p.parse_args()
-    summarize_validation(Path(a.output))
