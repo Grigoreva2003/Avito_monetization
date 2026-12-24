@@ -1,0 +1,65 @@
+{
+  "presentation_url": "https://docs.google.com/presentation/d/1j1zPYPOWozLE2Gnk1JApHdCg-70waPrdNczrfu9bfGw/edit?usp=drivesdk",
+  "slide_count": 10,
+  "slide_ids": [
+    "taxi_slide_01",
+    "taxi_slide_02",
+    "taxi_slide_03",
+    "taxi_slide_04",
+    "taxi_slide_05",
+    "taxi_slide_06",
+    "taxi_slide_07",
+    "taxi_slide_08",
+    "taxi_slide_09",
+    "taxi_slide_10"
+  ],
+  "speaker_notes": [
+    {
+      "slide_id": "taxi_slide_01",
+      "notes_present": true
+    },
+    {
+      "slide_id": "taxi_slide_02",
+      "notes_present": true
+    },
+    {
+      "slide_id": "taxi_slide_03",
+      "notes_present": true
+    },
+    {
+      "slide_id": "taxi_slide_04",
+      "notes_present": true
+    },
+    {
+      "slide_id": "taxi_slide_05",
+      "notes_present": true
+    },
+    {
+      "slide_id": "taxi_slide_06",
+      "notes_present": true
+    },
+    {
+      "slide_id": "taxi_slide_07",
+      "notes_present": true
+    },
+    {
+      "slide_id": "taxi_slide_08",
+      "notes_present": true
+    },
+    {
+      "slide_id": "taxi_slide_09",
+      "notes_present": true
+    },
+    {
+      "slide_id": "taxi_slide_10",
+      "notes_present": true
+    }
+  ],
+  "native_text_verified": true,
+  "native_formulas_verified": true,
+  "chart_format": "scientific PNG with source CSV; preserved intrinsic aspect ratio",
+  "visual_review": "all 10 slides inspected from native Google Slides PDF; slide 8 re-rendered after aspect-ratio correction",
+  "output_issue_checker_errors": 0,
+  "pdf_sha256": "ca2cd2f7a1e5cfd81f1c8f88ce01c668654830994edccb084f608fc8f215493f",
+  "checked_at": "2026-12-24"
+}

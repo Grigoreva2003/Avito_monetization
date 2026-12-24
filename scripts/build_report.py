@@ -284,7 +284,17 @@ def render_pdf(markdown, path, figures):
             im=Image(str(figures/Path(target).name)); im.drawHeight*=width/im.drawWidth; im.drawWidth=width
             story.extend([Spacer(1,5),im,Spacer(1,10)]); continue
         if line.startswith('$$'):
-            equation=line[2:-2]; buf=io.BytesIO(); math_to_image('$'+equation+'$',buf,format='png',dpi=220); buf.seek(0);buffers.append(buf)
+            if line == '$$':
+                equation_lines=[]
+                while i<len(lines) and lines[i].strip() != '$$':
+                    equation_lines.append(lines[i].strip()); i+=1
+                if i == len(lines):
+                    raise ValueError('Unclosed display-math block')
+                i+=1
+                equation=' '.join(equation_lines)
+            else:
+                equation=line[2:-2]
+            buf=io.BytesIO(); math_to_image('$'+equation+'$',buf,format='png',dpi=220); buf.seek(0);buffers.append(buf)
             im=Image(buf); scale=min(width/im.drawWidth,0.43); im.drawWidth*=scale; im.drawHeight*=scale
             story.extend([Spacer(1,5),im,Spacer(1,10)]); continue
         if line.startswith('|'):
