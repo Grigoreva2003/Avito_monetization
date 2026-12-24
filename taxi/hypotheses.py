@@ -9,7 +9,8 @@ from .experiment import write_json,write_csv
 
 def aggregate(out):
     f=json.loads((out/'frozen.json').read_text())
-    rows=list(csv.DictReader((out/'test_episodes.csv').open()))
+    with (out/'test_episodes.csv').open() as stream:
+        rows=list(csv.DictReader(stream))
     values={(r['scenario'],r['method'],int(r['seed'])):float(r['reward']) for r in rows}
     sids=sorted({r['scenario'] for r in rows}); seeds=list(range(*f['config']['test_seeds']))
     rng=np.random.default_rng(24122027); result=[]
