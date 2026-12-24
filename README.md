@@ -9,7 +9,6 @@
 | [Отчёт](report/report.md) | Идея, модель, формулы, параметры, гипотезы и результаты |
 | [proposal.pdf](proposal.pdf) · [исходник](proposal.md) | Обновлённый одностраничный план |
 | [Презентация](https://docs.google.com/presentation/d/1j1zPYPOWozLE2Gnk1JApHdCg-70waPrdNczrfu9bfGw/edit) · [PDF](report/presentation.pdf) | 10 слайдов для защиты |
-| [Соответствие ТЗ](docs/COMPLIANCE.md) | Требования и ссылки на подтверждения |
 | [Устройство кода](docs/ARCHITECTURE.md) | Модули, форматы и проверки |
 
 ## Результат
@@ -47,7 +46,7 @@ python run_project.py --prepare-only --output .cache/validation-new
 | `results/` | Замороженные модели, параметры и метрики HVFHV |
 | `figures/` | Графики HVFHV |
 | `report/` | Основной отчёт, презентация, история реальных серий |
-| `docs/` | Архитектура, соответствие ТЗ, зафиксированные протоколы |
+| `docs/` | Архитектура и зафиксированные протоколы |
 | `scripts/`, `tests/` | Запуск, проверка, сборка документов; тесты |
 | `reproducibility/` | Неизменяемый снимок прежнего кода и проверка рефакторинга |
 | `junk/synthetic/` | Прежние синтетические запуски, код, отчёты и слайды |

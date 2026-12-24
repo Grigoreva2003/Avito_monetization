@@ -200,4 +200,4 @@ python run_project.py --prepare-only --output .cache/validation-new
 
 Python 3.12+, CPU. Конфигурации, эмпирические пулы и seed включены в репозиторий; полные Parquet нужны только для повторного отбора и [сверки происхождения](../scripts/check_hvfhv_scale.py). [Проверка данных](../results/hvfhv_scale/data_checks.json), [точный повтор](../results/hvfhv_scale/reproduction_check.json), [проверка рефакторинга](../reproducibility/refactor_check.json).
 
-[Одностраничный план](../proposal.pdf) · [Презентация](https://docs.google.com/presentation/d/1j1zPYPOWozLE2Gnk1JApHdCg-70waPrdNczrfu9bfGw/edit) · [Соответствие ТЗ](../docs/COMPLIANCE.md)
+[Одностраничный план](../proposal.pdf) · [Презентация](https://docs.google.com/presentation/d/1j1zPYPOWozLE2Gnk1JApHdCg-70waPrdNczrfu9bfGw/edit)
