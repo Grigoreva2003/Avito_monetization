@@ -1,0 +1,52 @@
+{
+  "passed": true,
+  "months": {
+    "2024-01": {
+      "n": 10000,
+      "matched_attributes": 10000,
+      "old_overlap": 0
+    },
+    "2024-02": {
+      "n": 2000,
+      "matched_attributes": 2000,
+      "old_overlap": 0
+    },
+    "2024-03": {
+      "n": 3000,
+      "matched_attributes": 3000,
+      "old_overlap": 0
+    }
+  },
+  "checks": {
+    "2024-01:size_unique": true,
+    "2024-01:old_disjoint": true,
+    "2024-01:exact_72_shares": true,
+    "2024-01:fixed_arrival_counts": true,
+    "2024-01:3_zones": true,
+    "2024-01:official_attributes": true,
+    "2024-02:size_unique": true,
+    "2024-02:old_disjoint": true,
+    "2024-02:exact_72_shares": true,
+    "2024-02:fixed_arrival_counts": true,
+    "2024-02:3_zones": true,
+    "2024-02:official_attributes": true,
+    "2024-03:size_unique": true,
+    "2024-03:old_disjoint": true,
+    "2024-03:exact_72_shares": true,
+    "2024-03:fixed_arrival_counts": true,
+    "2024-03:3_zones": true,
+    "2024-03:official_attributes": true,
+    "nested_train": true,
+    "control_quotas": true,
+    "control_attributes": true,
+    "2024-02:common_pool": true,
+    "2024-02:identical_random_fields": true,
+    "2024-03:common_pool": true,
+    "2024-03:identical_random_fields": true,
+    "same_target_hash": true,
+    "volume_q010:same_availability": true,
+    "volume_q020:same_availability": true,
+    "volume_q040:same_availability": true,
+    "flat_q020:same_availability": true
+  }
+}

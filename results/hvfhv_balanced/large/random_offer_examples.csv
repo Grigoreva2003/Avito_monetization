@@ -1,0 +1,10 @@
+seed,minute,origin,candidate,source_row,destination,pay_usd,duration_minutes,distance_km,net_usd
+0,0,Manhattan,1,5836865,Bronx + Staten Island,49.7,44,32.961571840000005,36.515371264
+0,0,Manhattan,2,9845033,Manhattan,5.84,14,2.3679424,4.89282304
+0,0,Manhattan,3,5836865,Bronx + Staten Island,49.7,44,32.961571840000005,36.515371264
+0,0,Brooklyn + Queens,1,16772480,Brooklyn + Queens,8.47,11,2.7815438080000003,7.357382476800001
+0,0,Brooklyn + Queens,2,9856572,Manhattan,48.23,68,14.872545279999999,42.280981888
+0,0,Brooklyn + Queens,3,3031016,Brooklyn + Queens,6.47,13,3.5588569600000004,5.046457215999999
+0,0,Bronx + Staten Island,1,17325421,Manhattan,7.6,16,2.527267456,6.5890930176
+0,0,Bronx + Staten Island,2,2438859,Manhattan,13.18,21,3.5749504000000005,11.75001984
+0,0,Bronx + Staten Island,3,2438859,Manhattan,13.18,21,3.5749504000000005,11.75001984

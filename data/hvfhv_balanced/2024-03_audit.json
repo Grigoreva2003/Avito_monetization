@@ -1,0 +1,34 @@
+{
+  "month": "2024-03",
+  "source_file": "fhvhv_tripdata_2024-03.parquet",
+  "raw_rows": 21280788,
+  "exclusion_first_failure": {
+    "02_month_or_shift": 13387707,
+    "03_geography": 333460,
+    "04_special_or_shared": 299898,
+    "05_numeric_quality": 10188,
+    "retained": 7249535
+  },
+  "summary": {
+    "n": 7249235,
+    "mean_driver_pay": 18.188875187508284,
+    "mean_passenger_minutes": 19.6051799925552,
+    "mean_passenger_km": 6.724767461049511,
+    "pay_p10": 5.87,
+    "pay_p50": 13.8,
+    "pay_p90": 36.19,
+    "zero_pay_rows": 837
+  },
+  "retained_rows": 7249235,
+  "sampled_rows": 3000,
+  "prior_rows_excluded": 300,
+  "sample_target": 3000,
+  "frequency_counts": "same quantized January OD-hour distribution for every month and cohort",
+  "calendar_days": 31,
+  "target_sha256": "c874ecad47a41aa113431263c197d74d0ae4bf340f26b62d724a7a470c03d97e",
+  "source_sha256": "ff25b93f890f889637963b749d0839ec5a15f075d23ea5297b3312ed9a10d6d9",
+  "pool_sha256": "78d1691f2b35f4ddcf54ab8283ce5c8b27d568c24dc123d6e14e416988990569",
+  "duckdb": "2.0.1",
+  "config_sha256": "2b872575582f7d907d4a5d75f21367778eb170c8a5658bf417ef4fced0ae9f9e",
+  "seconds": 1.7037841249839403
+}

@@ -1,0 +1,9 @@
+{
+  "policy_episodes": 14400,
+  "independent_random_fields": 300,
+  "raw_test_trips": 3000,
+  "violations": 0,
+  "no_test_tuning": true,
+  "all_comparisons_published": true,
+  "uncertainty": "conditional Monte Carlo; excludes dataset sampling, availability assumptions and forecast error"
+}
