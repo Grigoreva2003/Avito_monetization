@@ -1,0 +1,26 @@
+{
+  "passed": true,
+  "checks": {
+    "validation_tuning.csv": true,
+    "validation_episodes.csv": true,
+    "test_episodes.csv": true,
+    "test_trajectories.csv": true,
+    "comparisons.csv": true,
+    "summary.csv": true,
+    "decision_examples.json": true,
+    "model_diagnostics.csv": true,
+    "oracle_consistency.csv": true,
+    "hypotheses.csv": true,
+    "validation_summary.csv": true,
+    "selected_parameters": true,
+    "source_hash": true,
+    "model_archives": true,
+    "model_files_intact": true,
+    "episode_count": true,
+    "resource_limits": true,
+    "time_accounting": true
+  },
+  "test_policy_episodes": 16200,
+  "source_sha256": "b6624f4c0c4b9bbbe4761426960ce2dd45e14a9f050547ab271a9518ae33183c",
+  "note": "Same-seed reproduction checks repeatability, not independent evidence. Runtime metadata may differ."
+}

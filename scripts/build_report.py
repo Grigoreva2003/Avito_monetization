@@ -28,6 +28,9 @@ def table(header, rows):
 
 
 def compose(out, figures, dest):
+    if json.loads((out/'frozen.json').read_text())['config'].get('version') == 2:
+        from scripts.report_v2 import compose as compose_v2
+        return compose_v2(out, figures, dest)
     summary=json.loads((out/'summary.json').read_text())
     comp=json.loads((out/'comparisons.json').read_text())
     frozen=json.loads((out/'frozen.json').read_text())
@@ -303,7 +306,7 @@ def render_pdf(markdown, path, figures):
 
 
 def main():
-    p=argparse.ArgumentParser();p.add_argument('--output',default='results');p.add_argument('--figures',default='figures');p.add_argument('--report',default='report');a=p.parse_args()
+    p=argparse.ArgumentParser();p.add_argument('--output',default='results/v2');p.add_argument('--figures',default='figures/v2');p.add_argument('--report',default='report');a=p.parse_args()
     dest=Path(a.report);dest.mkdir(parents=True,exist_ok=True)
     md=compose(Path(a.output),Path(a.figures),dest);(dest/'report.md').write_text(md)
     render_pdf(md,dest/'report.pdf',Path(a.figures));print('Built',dest/'report.pdf')

@@ -1,0 +1,3 @@
+hypothesis,baseline,scenarios,independent_seed_vectors,difference,difference_sd,ci_low,ci_high,relative_percent,supported,split,interpretation
+H1,per_minute,9,300,5.7075074074074035,33.03944487062774,1.958039722222215,9.41683157407407,0.12112390335977757,True,test,primary
+H2,dp_no_zone,3,300,62.45222222222219,147.48219811609286,46.74895944444441,79.56752916666666,1.096900398186729,True,test,secondary_descriptive

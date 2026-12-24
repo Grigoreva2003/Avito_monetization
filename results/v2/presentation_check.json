@@ -1,0 +1,12 @@
+{
+  "slides": 10,
+  "pptx_sha256": "1badf58586c995ae6d35a6c746315b08cefd234f38ea848d958c9321c605a8f0",
+  "structure_passed": true,
+  "layout_findings": 0,
+  "native_tables": 4,
+  "first_party_reimport_passed": true,
+  "speaker_notes_with_cues_and_sources": 10,
+  "report_pages": 10,
+  "visual_review": "All 10 report pages and all 10 saved-deck slides inspected.",
+  "limitations": "Microsoft PowerPoint application editing not tested. PDF slides are snapshots; PPTX tables and text are editable."
+}

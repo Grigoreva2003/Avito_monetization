@@ -10,9 +10,10 @@ sys.path.insert(0,str(ROOT))
 from taxi.experiment import signature
 
 def main():
-    p=argparse.ArgumentParser();p.add_argument('replica');p.add_argument('--reference',default='results');p.add_argument('--receipt');a=p.parse_args()
+    p=argparse.ArgumentParser();p.add_argument('replica');p.add_argument('--reference',default='results/v2');p.add_argument('--receipt');a=p.parse_args()
     orig=Path(a.reference);replica=Path(a.replica)
     files=['validation_tuning.csv','validation_episodes.csv','test_episodes.csv','test_trajectories.csv','comparisons.csv','summary.csv','decision_examples.json','model_diagnostics.csv','oracle_consistency.csv']
+    if (orig/'hypotheses.csv').exists():files += ['hypotheses.csv','validation_summary.csv']
     checks={name:(orig/name).read_bytes()==(replica/name).read_bytes() for name in files}
     f=json.loads((orig/'frozen.json').read_text());g=json.loads((replica/'frozen.json').read_text())
     checks['selected_parameters']=f['selected']==g['selected']

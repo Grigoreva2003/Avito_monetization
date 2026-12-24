@@ -1,0 +1,30 @@
+[
+  {
+    "hypothesis": "H1",
+    "baseline": "per_minute",
+    "scenarios": 9,
+    "independent_seed_vectors": 300,
+    "difference": 5.7075074074074035,
+    "difference_sd": 33.03944487062774,
+    "ci_low": 1.958039722222215,
+    "ci_high": 9.41683157407407,
+    "relative_percent": 0.12112390335977757,
+    "supported": true,
+    "split": "test",
+    "interpretation": "primary"
+  },
+  {
+    "hypothesis": "H2",
+    "baseline": "dp_no_zone",
+    "scenarios": 3,
+    "independent_seed_vectors": 300,
+    "difference": 62.45222222222219,
+    "difference_sd": 147.48219811609286,
+    "ci_low": 46.74895944444441,
+    "ci_high": 79.56752916666666,
+    "relative_percent": 1.096900398186729,
+    "supported": true,
+    "split": "test",
+    "interpretation": "secondary_descriptive"
+  }
+]

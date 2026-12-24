@@ -1,0 +1,10 @@
+{
+  "v1_files_preserved": 57,
+  "core_unchanged": true,
+  "proposal_pages": 1,
+  "unit_tests_passed": 12,
+  "validation_only_no_test": true,
+  "validation_only_matches_full_run": true,
+  "reproduction_passed": true,
+  "date": "2026-12-24"
+}
