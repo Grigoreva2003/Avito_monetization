@@ -1,0 +1,214 @@
+{
+  "config": {
+    "version": "hvfhv-fixed-3zones-v1",
+    "months": {
+      "train": "2024-01",
+      "validation": "2024-02",
+      "test": "2024-03"
+    },
+    "boroughs": [
+      "Manhattan",
+      "Brooklyn + Queens",
+      "Bronx + Staten Island"
+    ],
+    "start_hour": 8,
+    "horizon_minutes": 480,
+    "distance_budget_km": 200,
+    "start_zone": 0,
+    "cost_per_km_usd": 0.4,
+    "pickup_minutes": 5,
+    "pickup_km": 1.0,
+    "model_menu_samples": 128,
+    "max_menu_size": 3,
+    "menu_sizes": [
+      1,
+      3
+    ],
+    "arrival_scenarios": [
+      {
+        "name": "volume_q010",
+        "base_rate": 0.1,
+        "volume_scaled": true
+      },
+      {
+        "name": "volume_q020",
+        "base_rate": 0.2,
+        "volume_scaled": true
+      },
+      {
+        "name": "volume_q040",
+        "base_rate": 0.4,
+        "volume_scaled": true
+      },
+      {
+        "name": "flat_q020",
+        "base_rate": 0.2,
+        "volume_scaled": false
+      }
+    ],
+    "arrival_cap": 0.8,
+    "threshold_per_minute": [
+      0,
+      0.1,
+      0.2,
+      0.3,
+      0.4,
+      0.5,
+      0.6,
+      0.7,
+      0.8,
+      0.9,
+      1,
+      1.1,
+      1.2,
+      1.3,
+      1.4,
+      1.5,
+      1.6,
+      1.7,
+      1.8,
+      1.9
+    ],
+    "threshold_per_km": [
+      0,
+      0.25,
+      0.5,
+      0.75,
+      1,
+      1.25,
+      1.5,
+      1.75,
+      2,
+      2.25,
+      2.5,
+      2.75,
+      3,
+      3.25,
+      3.5,
+      3.75,
+      4,
+      4.25,
+      4.5,
+      4.75
+    ],
+    "continuation_scales": [
+      0,
+      0.1,
+      0.2,
+      0.3,
+      0.4,
+      0.5,
+      0.6,
+      0.7,
+      0.8,
+      0.9,
+      1,
+      1.1,
+      1.2,
+      1.3,
+      1.4,
+      1.5,
+      1.6,
+      1.7,
+      1.8,
+      1.9
+    ],
+    "sampling_seed": 24122036,
+    "model_seed": 24122037,
+    "simulation_seed": 24122038,
+    "bootstrap_seed": 24122039,
+    "bootstrap_repetitions": 5000,
+    "filters": {
+      "licenses": [
+        "HV0003",
+        "HV0005"
+      ],
+      "min_trip_seconds": 120,
+      "max_trip_seconds": 10800,
+      "min_trip_miles": 0.1,
+      "max_trip_miles": 100,
+      "min_driver_pay": 0,
+      "max_driver_pay": 500,
+      "timestamp_tolerance_seconds": 60
+    },
+    "month_sample_sizes": {
+      "2024-01": 10000,
+      "2024-02": 2000,
+      "2024-03": 3000
+    },
+    "validation_episodes": 200,
+    "test_episodes": 300,
+    "zone_map": {
+      "Manhattan": 0,
+      "Brooklyn": 1,
+      "Queens": 1,
+      "Bronx": 2,
+      "Staten Island": 2
+    },
+    "target_base_size": 1000,
+    "cohort": "large"
+  },
+  "source_sha256": "9b1806297226f737e10b9add7eb1fedb82962a275454cbcf8b20ca7e394b0d59",
+  "selected": {
+    "volume_q010_k1": {
+      "per_minute": 0.4,
+      "per_km": 0,
+      "dp": 0.9
+    },
+    "volume_q010_k3": {
+      "per_minute": 0,
+      "per_km": 0,
+      "dp": 1
+    },
+    "volume_q020_k1": {
+      "per_minute": 0.4,
+      "per_km": 0,
+      "dp": 0.9
+    },
+    "volume_q020_k3": {
+      "per_minute": 0.6,
+      "per_km": 0,
+      "dp": 1
+    },
+    "volume_q040_k1": {
+      "per_minute": 0.6,
+      "per_km": 0,
+      "dp": 0.9
+    },
+    "volume_q040_k3": {
+      "per_minute": 0.8,
+      "per_km": 1.75,
+      "dp": 1
+    },
+    "flat_q020_k1": {
+      "per_minute": 0.5,
+      "per_km": 0,
+      "dp": 0.9
+    },
+    "flat_q020_k3": {
+      "per_minute": 0.6,
+      "per_km": 1.75,
+      "dp": 0.9
+    }
+  },
+  "normalizer": 41.666666666666664,
+  "data_sha256": {
+    "2024-01": "0356e4f4826a454ba288f603d35e24e43795481679482d6e67c97368b32edbee",
+    "2024-02": "8267810b03f714e0fcbfcc166cd87d6d72521e426d8a069aa8531655d9d060c6"
+  },
+  "model_sha256": {
+    "volume_q040_k1.npz": "c9ad17e780a79b8bd8918f09cd17d0e7f37322c2ec44e5a3cec6334fb81d656e",
+    "volume_q040_k3.npz": "95d7ab69567d029978717e209dc43cbe393adb8fbc9e49910c642ab05bedc170",
+    "volume_q010_k3.npz": "3f29c33f403debd82cdee8a38cb4f827e51e14682b7080ba5ddd5c7f3cf7b8d4",
+    "volume_q010_k1.npz": "04fe31d7c3397e70449e78388c5c7dffc3b783d4d057c49969295c2513e9ff1f",
+    "flat_q020_k3.npz": "e6777efb0397e1258ff796d2d42467107e80350727c1f8878ec354d2499d84c0",
+    "flat_q020_k1.npz": "27577f39e8864da114349fe359fb3f386d7a097af448ab1443ed6eaa3460a91d",
+    "volume_q020_k1.npz": "568da56d5bfb0009c7551556e1ba1607a8692ef4b52648eda991eeff9997c05b",
+    "volume_q020_k3.npz": "009a2f645233a0bc5f99023e3ee40b99dcf98cd473e4f9c43dabb1ca329e66e6"
+  },
+  "target_sha256": "c874ecad47a41aa113431263c197d74d0ae4bf340f26b62d724a7a470c03d97e",
+  "python": "3.12.16",
+  "numpy": "2.5.5",
+  "prepare_seconds": 8.209079457999906,
+  "uncertainty": "paired seed bootstrap conditional on fixed sampled trips; not population or causal uncertainty"
+}
