@@ -1,0 +1,26 @@
+[
+  {
+    "name": "fhvhv_tripdata_2024-01.parquet",
+    "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/fhvhv_tripdata_2024-01.parquet",
+    "bytes": 472757547,
+    "sha256": "9897de352aa52cea36b70348cc6721b8d4494327ce39c85f0dba83d86ecaa098"
+  },
+  {
+    "name": "fhvhv_tripdata_2024-02.parquet",
+    "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/fhvhv_tripdata_2024-02.parquet",
+    "bytes": 462475428,
+    "sha256": "54bafa7bcf3f06e7833fcbccf7ef158eb793a72ee1c4bb8bf080e56ae71a15d6"
+  },
+  {
+    "name": "fhvhv_tripdata_2024-03.parquet",
+    "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/fhvhv_tripdata_2024-03.parquet",
+    "bytes": 507940560,
+    "sha256": "ff25b93f890f889637963b749d0839ec5a15f075d23ea5297b3312ed9a10d6d9"
+  },
+  {
+    "name": "taxi_zone_lookup.csv",
+    "url": "https://d37ci6vzurychx.cloudfront.net/misc/taxi_zone_lookup.csv",
+    "bytes": 12331,
+    "sha256": "1a99e105092230f8620f301edcca7f80d3080642ff404d28ed957d3fa222c8ed"
+  }
+]

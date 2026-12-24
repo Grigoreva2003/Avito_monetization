@@ -1,0 +1,34 @@
+{
+  "month": "2024-02",
+  "source_file": "fhvhv_tripdata_2024-02.parquet",
+  "raw_rows": 19359148,
+  "exclusion_first_failure": {
+    "02_month_or_shift": 12320075,
+    "03_geography": 301352,
+    "04_special_or_shared": 267131,
+    "05_numeric_quality": 9409,
+    "retained": 6461181
+  },
+  "summary": {
+    "n": 6461181,
+    "mean_driver_pay": 17.682548549551047,
+    "mean_passenger_minutes": 18.96693402490961,
+    "mean_passenger_km": 6.778071392230724,
+    "pay_p10": 5.74,
+    "pay_p50": 13.64,
+    "pay_p90": 34.79,
+    "zero_pay_rows": 876
+  },
+  "retained_rows": 6461181,
+  "sampled_rows": 200,
+  "sample_target": 200,
+  "frequency_counts": "full eligible-trip counts divided by calendar days; not offer observations",
+  "calendar_days": 29,
+  "nonempty_strata": 40,
+  "empty_strata": 0,
+  "source_sha256": "54bafa7bcf3f06e7833fcbccf7ef158eb793a72ee1c4bb8bf080e56ae71a15d6",
+  "pool_sha256": "97b06c7a92f5cc68e59d2cce6ae65b5f0d5535c77a7e2c0bd42bfea673c38e4f",
+  "duckdb": "2.0.1",
+  "config_sha256": "11834a1262865dcdef1dff39187e3d9ab7ca1feab02617adae9a26124589c61a",
+  "seconds": 1.2977696250018198
+}
