@@ -1,0 +1,23 @@
+{
+  "passed": true,
+  "months": {
+    "2024-01": {
+      "expected": 1000,
+      "matched_row_ids": 1000,
+      "matched_attributes": 1000,
+      "passed": true
+    },
+    "2024-02": {
+      "expected": 200,
+      "matched_row_ids": 200,
+      "matched_attributes": 200,
+      "passed": true
+    },
+    "2024-03": {
+      "expected": 300,
+      "matched_row_ids": 300,
+      "matched_attributes": 300,
+      "passed": true
+    }
+  }
+}

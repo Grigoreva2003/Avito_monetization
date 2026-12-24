@@ -33,7 +33,7 @@ class EmpiricalTests(unittest.TestCase):
         m=simulate_batch(f,np.ones((1,1,1),bool),c,2,'dp',[1],v)
         self.assertEqual(m['reward'][0,0],0);self.assertEqual(m['rides'][0,0],0)
 
-    def test_tuple_sampling_and_future_independence(self):
+    def test_tuple_sampling_and_seed_reproducibility(self):
         c={'horizon_minutes':60,'max_menu_size':3,'simulation_seed':42,'pickup_km':1,'pickup_minutes':5,'cost_per_km_usd':.4}
         p={'counts':np.array([[[20]]]),'lengths':np.array([[[2]]]),
            'km':np.array([[[[1.,4.]]]]),'minutes':np.array([[[[3.,9.]]]]),
@@ -43,4 +43,21 @@ class EmpiricalTests(unittest.TestCase):
         np.testing.assert_equal(f['pay'],np.where(f['row_id']==10,5.,12.))
         np.testing.assert_equal(f['duration'],np.where(f['row_id']==10,8,14))
         np.testing.assert_allclose(f['reward'],f['pay']-.4*f['km'])
+
+class SampleProtocolTests(unittest.TestCase):
+    def test_published_sample_sizes_and_strata(self):
+        import json
+        from pathlib import Path
+        root=Path(__file__).resolve().parents[1]
+        c=json.loads((root/'configs/hvfhv_2024.json').read_text())
+        self.assertEqual(list(c['months'].values()),['2024-01','2024-02','2024-03'])
+        for month,n in c['month_sample_sizes'].items():
+            with np.load(root/'data/hvfhv_small'/f'{month}_pools.npz') as p:
+                self.assertEqual(int(p['lengths'].sum()),n)
+                self.assertTrue(np.all(p['lengths']>0))
+                ids=np.concatenate([p['row_id'][0,h,z,:int(p['lengths'][0,h,z])] for h in range(8) for z in range(5)])
+                self.assertEqual(len(np.unique(ids)),n)
+        self.assertEqual(len(c['continuation_scales']),len(c['threshold_per_minute']))
+        self.assertEqual(len(c['continuation_scales']),len(c['threshold_per_km']))
+
 if __name__=='__main__':unittest.main()
